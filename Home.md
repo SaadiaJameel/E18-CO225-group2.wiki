@@ -16,4 +16,7 @@ For further reading: https://drive.google.com/file/d/1lD2b7ClqJEiwjl6yiRbkK3wW3d
 
 ### Project plan
 
-### Team members
+### Team Members
+E/18/147   JAMEEL S.
+E/18/379   WANDURAGALA T.D.B.
+E/18/
