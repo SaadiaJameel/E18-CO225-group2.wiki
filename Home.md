@@ -4,4 +4,10 @@
 
 ## Overview and application content
 
+## The solution architecture 
+
+## The technology stack
+
+## Project plan
+
 
