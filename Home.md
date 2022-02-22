@@ -20,7 +20,7 @@ Data Access Layer: **SQL Queries**
 
 ### Project plan
 
-![image](https://user-images.githubusercontent.com/73426961/155182715-3916d59b-77ae-4b2d-b5bc-385e68c894f6.png)
+![image](https://user-images.githubusercontent.com/73426961/155182978-25b1cfd6-55bb-4cb7-ad7c-9f802751927d.png)
 
 ### Team Members
 * E/18/147   JAMEEL S.<br>
