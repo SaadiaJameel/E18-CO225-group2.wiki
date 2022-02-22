@@ -14,10 +14,10 @@ For further reading: https://drive.google.com/file/d/1lD2b7ClqJEiwjl6yiRbkK3wW3d
 
 ### The technology stack
 
-Code: JAVA
-User Interface: Android Studio
-Back End (Service API): Spring Tool
-Storage (Database): MYSQL
+Code: JAVA <br>
+User Interface: Android Studio <br>
+Back End (Service API): Spring Tool <br>
+Storage (Database): MYSQL <br>
 Data Access Layer: SQL Queries
 
 ### Project plan
