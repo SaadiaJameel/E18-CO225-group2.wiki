@@ -28,4 +28,4 @@ Data Access Layer: **SQL Queries**
 * E/18/379   WANDURAGALA T.D.B.<br>
 * E/18/398   WIJERATHNE R.M.N.S. <br>
 
-For further reading: https://drive.google.com/file/d/1lD2b7ClqJEiwjl6yiRbkK3wW3dfTh-Q5/view?usp=sharing
+For further reading: https://drive.google.com/file/d/1urNOtUBHQnanwjyEmetHx041nSgR4SsB/view?usp=sharing
