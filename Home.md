@@ -10,6 +10,8 @@ For further reading: https://drive.google.com/file/d/1lD2b7ClqJEiwjl6yiRbkK3wW3d
 
 ### The solution architecture 
 
+
+
 ### The technology stack
 
 
