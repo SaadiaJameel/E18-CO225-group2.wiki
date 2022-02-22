@@ -10,6 +10,7 @@ For further reading: https://drive.google.com/file/d/1lD2b7ClqJEiwjl6yiRbkK3wW3d
 
 ### The solution architecture 
 
+![image](https://user-images.githubusercontent.com/73426961/155167593-860dc4f5-5576-44d4-986a-5a98e34a9729.png)
 
 
 ### The technology stack
