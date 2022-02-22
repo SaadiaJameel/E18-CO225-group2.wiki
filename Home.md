@@ -20,6 +20,8 @@ Data Access Layer: **SQL Queries**
 
 ### Project plan
 
+![image](https://user-images.githubusercontent.com/73426961/155182715-3916d59b-77ae-4b2d-b5bc-385e68c894f6.png)
+
 ### Team Members
 * E/18/147   JAMEEL S.<br>
 * E/18/379   WANDURAGALA T.D.B.<br>
