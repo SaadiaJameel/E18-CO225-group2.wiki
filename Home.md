@@ -12,7 +12,7 @@ This application allows undergraduates keep track of their academic performance.
 
 ### The technology stack
 
-Code: **JAVA **<br>
+Code: **JAVA** <br>
 User Interface: **Android Studio** <br>
 Back End (Service API): **Spring Tool** <br>
 Storage (Database): **MYSQL** <br>
