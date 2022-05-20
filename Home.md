@@ -6,6 +6,8 @@
 
 This application allows undergraduates keep track of their academic performance. In addition, the app will also help students calculate grades required to attain a GPA that he/she is aiming for. 
 
+User Guide: https://drive.google.com/file/d/1ad8SrnjhwkXfNUWab5wDouFj7vfQfs1C/view
+
 ### The solution architecture 
 
 ![image](https://user-images.githubusercontent.com/73426961/155167593-860dc4f5-5576-44d4-986a-5a98e34a9729.png)
@@ -21,7 +23,6 @@ Data Access Layer: **SQL Queries**
 ### Project plan
 
 ![image](https://user-images.githubusercontent.com/73426961/155183049-6ae0e93f-3dd6-4d4a-8bef-3c2087c14bfe.png)
-
 
 ### Team Members
 * E/18/147   JAMEEL S.<br>
