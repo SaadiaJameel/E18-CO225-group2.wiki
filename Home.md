@@ -6,7 +6,7 @@
 
 This application allows undergraduates keep track of their academic performance. In addition, the app will also help students calculate grades required to attain a GPA that he/she is aiming for. 
 
-User Guide: https://drive.google.com/file/d/1ad8SrnjhwkXfNUWab5wDouFj7vfQfs1C/view
+User Guide: https://drive.google.com/file/d/1HCtPx45UMT_Wjx5hNtxDFQtKJPrKQcbE/view
 
 ### The solution architecture 
 
